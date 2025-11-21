@@ -1,0 +1,21 @@
+.homepage {
+  min-height: 100vh;
+  padding-top: 0;
+}
+
+// Add padding to first section to account for fixed navbar
+.hero {
+  padding-top: 80px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding-top: 50px;
+  }
+}

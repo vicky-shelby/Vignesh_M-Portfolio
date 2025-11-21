@@ -1,0 +1,81 @@
+@import '../variables.scss';
+
+.floating-elements {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+
+  .floating-shape {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.1;
+    animation: float-around 20s infinite linear;
+
+    &.shape-1 {
+      width: 80px;
+      height: 80px;
+      background: $gradient-primary;
+      top: 20%;
+      left: 10%;
+      animation-duration: 25s;
+    }
+
+    &.shape-2 {
+      width: 120px;
+      height: 120px;
+      background: $gradient-secondary;
+      top: 60%;
+      right: 15%;
+      animation-duration: 30s;
+      animation-direction: reverse;
+    }
+
+    &.shape-3 {
+      width: 60px;
+      height: 60px;
+      background: $gradient-primary;
+      bottom: 30%;
+      left: 20%;
+      animation-duration: 35s;
+    }
+
+    &.shape-4 {
+      width: 100px;
+      height: 100px;
+      background: $gradient-primary;
+      top: 10%;
+      right: 30%;
+      animation-duration: 28s;
+      animation-direction: reverse;
+    }
+
+    &.shape-5 {
+      width: 40px;
+      height: 40px;
+      background: $gradient-secondary;
+      bottom: 20%;
+      right: 10%;
+      animation-duration: 22s;
+    }
+  }
+}
+
+@keyframes float-around {
+  0% {
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-30px) translateX(30px) rotate(120deg);
+  }
+  66% {
+    transform: translateY(30px) translateX(-20px) rotate(240deg);
+  }
+  100% {
+    transform: translateY(0px) translateX(0px) rotate(360deg);
+  }
+}

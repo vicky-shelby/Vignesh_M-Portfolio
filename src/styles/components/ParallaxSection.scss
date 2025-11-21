@@ -1,0 +1,11 @@
+@import '../variables.scss';
+
+.parallax-section {
+  position: relative;
+  overflow: hidden;
+  
+  .parallax-content {
+    will-change: transform;
+    transition: transform 0.1s ease-out;
+  }
+}

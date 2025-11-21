@@ -1,0 +1,125 @@
+@import '../variables.scss';
+
+.about {
+  padding: 4rem 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  background: var(--bg-secondary);
+  position: relative;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: linear-gradient(to bottom, transparent, var(--bg-secondary));
+    z-index: 1;
+  }
+  
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: linear-gradient(to top, #374151, var(--bg-secondary));
+    z-index: 1;
+    
+    [data-theme="light"] & {
+      background: linear-gradient(to top, #e5e7eb, var(--bg-secondary));
+    }
+  }
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  scroll-snap-align: start;
+
+  h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--text-primary);
+    font-weight: 700;
+    color: var(--secondary);
+  }
+
+  .about-content {
+    width: 100%;
+    position: relative;
+    z-index: 2;
+  }
+  
+  p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    margin-bottom: 3rem;
+  }
+  
+  .about-stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 2rem;
+    
+    .stat-item {
+      text-align: center;
+      
+      h3 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 0.5rem;
+      }
+      
+      p {
+        font-size: 1rem;
+        color: var(--text-tertiary);
+        margin: 0;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 3rem 1rem;
+    
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .about {
+    padding: 2rem 0.75rem;
+    
+    h2 {
+      font-size: 1.8rem;
+    }
+    
+    p {
+      font-size: 1rem;
+    }
+    
+    .about-stats {
+      flex-direction: column;
+      gap: 1.5rem;
+      
+      .stat-item h3 {
+        font-size: 2rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+// Modern Vibrant Palette - Light Mode
+// Purple & Blue gradient theme
+$primary-light: #6366f1; // Vibrant indigo
+$primary-dark-light: #4f46e5; // Deep indigo
+$primary-lighter: #818cf8; // Light indigo
+
+$secondary-light: #8b5cf6; // Purple
+$secondary-dark-light: #7c3aed; // Deep purple
+$secondary-lighter: #a78bfa; // Light purple
+
+$accent-light: #ec4899; // Hot pink
+$accent-dark-light: #db2777; // Deep pink
+$accent-lighter: #f472b6; // Light pink
+
+$bg-light: #fafafa; // Off-white
+$bg-light-secondary: #f5f3ff; // Light purple tint
+$bg-light-tertiary: #ede9fe; // Lighter purple
+
+$text-light-primary: #1e1b4b; // Deep indigo (almost black)
+$text-light-secondary: #4338ca; // Indigo
+$text-light-tertiary: #6366f1; // Vibrant indigo
+
+// Modern Dark Mode Colors
+// Deep purple & cyan theme
+$primary-dark: #a78bfa; // Light purple
+$primary-dark-dark: #8b5cf6; // Purple
+$primary-dark-lighter: #c4b5fd; // Very light purple
+
+$secondary-dark: #06b6d4; // Cyan
+$secondary-dark-dark: #0891b2; // Deep cyan
+$secondary-dark-lighter: #22d3ee; // Light cyan
+
+$accent-dark: #f472b6; // Pink
+$accent-dark-dark: #ec4899; // Hot pink
+$accent-dark-lighter: #f9a8d4; // Light pink
+
+$bg-dark: #0f0a1e; // Very dark purple
+$bg-dark-secondary: #1a1333; // Dark purple
+$bg-dark-tertiary: #2d1b69; // Medium dark purple
+
+$text-dark-primary: #f5f3ff; // Almost white with purple tint
+$text-dark-secondary: #e9d5ff; // Light purple
+$text-dark-tertiary: #c4b5fd; // Purple tint
+
+$success: #10b981;
+$warning: #f59e0b;
+$error: #ef4444;
+
+// CSS Variables for theme switching
+:root {
+  --primary: #{$primary-light};
+  --primary-dark: #{$primary-dark-light};
+  --primary-light: #{$primary-lighter};
+  --secondary: #{$secondary-light};
+  --secondary-dark: #{$secondary-dark-light};
+  --accent: #{$accent-light};
+  --accent-dark: #{$accent-dark-light};
+  --bg-primary: #{$bg-light};
+  --bg-secondary: #{$bg-light-secondary};
+  --bg-tertiary: #{$bg-light-tertiary};
+  --text-primary: #{$text-light-primary};
+  --text-secondary: #{$text-light-secondary};
+  --text-tertiary: #{$text-light-tertiary};
+}
+
+[data-theme="dark"] {
+  --primary: #{$primary-dark};
+  --primary-dark: #{$primary-dark-dark};
+  --primary-light: #{$primary-dark-lighter};
+  --secondary: #{$secondary-dark};
+  --secondary-dark: #{$secondary-dark-dark};
+  --accent: #{$accent-dark};
+  --accent-dark: #{$accent-dark-dark};
+  --bg-primary: #{$bg-dark};
+  --bg-secondary: #{$bg-dark-secondary};
+  --bg-tertiary: #{$bg-dark-tertiary};
+  --text-primary: #{$text-dark-primary};
+  --text-secondary: #{$text-dark-secondary};
+  --text-tertiary: #{$text-dark-tertiary};
+}
+
+// Selective theme transitions for better performance
+body,
+section,
+.navbar,
+.hero,
+.about,
+.skills,
+.projects,
+.contact,
+.card,
+button,
+input,
+textarea {
+  transition: background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+    color 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+// Gradients using CSS variables
+$gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+$gradient-secondary: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+$gradient-dark: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
+
+// Shadows
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+$shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+// Border Radius
+$radius-sm: 0.375rem;
+$radius-md: 0.5rem;
+$radius-lg: 0.75rem;
+$radius-xl: 1rem;
+$radius-full: 9999px;

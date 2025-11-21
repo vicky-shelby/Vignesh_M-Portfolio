@@ -1,0 +1,51 @@
+@import '../variables.scss';
+
+.contact {
+  padding: 4rem 2rem;
+  background: #1e293b;
+  
+  [data-theme="light"] & {
+    background: #f8fafc;
+  }
+  color: white;
+  
+  [data-theme="light"] & {
+    color: var(--text-primary);
+  }
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  scroll-snap-align: start;
+
+  h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    color: var(--primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: var(--text-tertiary);
+  }
+
+  .contact-info {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: $radius-xl;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    
+    p {
+      margin: 0.75rem 0;
+      font-size: 1.1rem;
+      color: white;
+    }
+  }
+}
